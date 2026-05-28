@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Nirvana.ShaToCrcSalt/1.0.0": {
+        "runtime": {
+          "Nirvana.ShaToCrcSalt.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Nirvana.ShaToCrcSalt/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

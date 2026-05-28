@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Nirvana.ToSalt/1.0.0": {
+        "runtime": {
+          "Nirvana.ToSalt.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Nirvana.ToSalt/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

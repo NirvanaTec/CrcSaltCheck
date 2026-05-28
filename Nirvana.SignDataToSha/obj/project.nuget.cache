@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "OOK0HgfgmUc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\fengh\\Desktop\\Fantnel\\crc\\Nirvana.CrcSaltCheck\\Nirvana.SignDataToSha\\Nirvana.SignDataToSha.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\fengh\\.nuget\\packages\\bouncycastle.cryptography\\2.6.2\\bouncycastle.cryptography.2.6.2.nupkg.sha512"
+  ],
+  "logs": []
+}

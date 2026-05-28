@@ -1,0 +1,7 @@
+<Solution>
+    <Project Path="Nirvana.Authentication/Nirvana.Authentication.csproj"/>
+    <Project Path="Nirvana.CrcSalt/Nirvana.CrcSalt.csproj"/>
+    <Project Path="Nirvana.InitializeMessage/Nirvana.InitializeMessage.csproj"/>
+    <Project Path="Nirvana.ShaToCrcSalt/Nirvana.ShaToCrcSalt.csproj"/>
+    <Project Path="Nirvana.SignDataToSha/Nirvana.SignDataToSha.csproj"/>
+</Solution>
