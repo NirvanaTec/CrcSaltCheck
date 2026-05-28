@@ -102,5 +102,5 @@ Wireshark[Hex Dump] + Proxifier
 
 ### 联系方式
 - 官网: https://npyyds.top/
-- Gitee: https://gitee.com/newNP/CrcSaltCheck/
+- Gitee: https://gitee.com/newNP/crc-salt-check/
 - GitHub: https://github.com/NirvanaTec/CrcSaltCheck/
